@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <!-- 表格标签：table
+        行标签:tr table row
+        列标签:td table data
+        caption:表格标题
+        -->
+
+<!-- 下面是一个三行三列的表格 -->
+
+  <p>表格标签：table<br/>
+        行标签:tr<br/>
+        列标签:td <br/>
+        caption:表格标题<br/>
+      </p><br/>
+        <table>
+          <caption>三行三列的用户信息表</caption>
+          <tr>
+            <td>姓名</td>
+            <td>年龄</td>
+            <td>住址</td>
+          </tr>
+          <tr>
+            <td>张三</td>
+            <td>18</td>
+            <td>上海</td>
+          </tr>
+          <tr>
+            <td>李四</td>
+            <td>20</td>
+            <td>北京</td>
+          </tr>
+        </table>
+        <!-- 给table添加边框
+          border:边界 边境 
+
+          在table标签中添加border属性，默认会给每个单元格添加边框，
+          我们就会看到整个表格有一层边框
+          每个单元格都有边框
+        -->
+          <p>给table添加边框<br/>
+          border:边界 边境 <br/>
+
+          在table标签中添加border属性，默认会给每个单元格添加边框，<br/>
+          我们就会看到整个表格有一层边框<br/>  
+          每个单元格都有边框</p><br/>
+          <table border="1px">
+          <tr>
+            <td>姓名</td>
+            <td>年龄</td>
+            <td>住址</td>
+          </tr>
+          <tr>
+            <td>张三</td>
+            <td>18</td>
+            <td>上海</td>
+          </tr>
+          <tr>
+            <td>李四</td>
+            <td>20</td>
+            <td>北京</td>
+          </tr>
+        </table>
+        <!--   cellspacing:单元格间距
+           cell:单元
+           spacing:间隔，间距
+          单元格间距默认是2px
+          我们可以通过添加cellspacing属性来改变单元格间距
+          cellspacing="0px" 代表单元格间距为0px
+          这样子，每个单元格就没有间距了
+        -->
+          <table border="1px" cellspacing="0px">
+          <tr>
+            <td>姓名</td>
+            <td>年龄</td>
+            <td>住址</td>
+          </tr>
+          <tr>
+            <td>张三</td>
+            <td>18</td>
+            <td>上海</td>
+          </tr>
+          <tr>
+            <td>李四</td>
+            <td>20</td>
+            <td>北京</td>
+          </tr>
+        </table>
+
+        <!-- cellpadding:单元格填充
+          单元格填充默认是3px
+          我们可以通过添加cellpadding属性来改变单元格填充
+          cellpadding="10px" 代表单元格填充为10px
+          这样子，每个单元格就有10px的填充了(效果是单元格的上下左右都填充)
+          cell:单元
+          padding:填充
+ -->
+        <table border="1px" cellspacing="0px" cellpadding="10px">
+          <tr>
+            <td>姓名</td>
+            <td>年龄</td>
+            <td>住址</td>
+          </tr>
+          <tr>
+            <td>张三</td>
+            <td>18</td>
+            <td>上海</td>
+          </tr>
+          <tr>
+            <td>李四</td>
+            <td>20</td>
+            <td>北京</td>
+          </tr>
+        </table>
+
+        <!--
+        align:对齐方式
+          align属性可以设置表格的对齐方式
+          align属性也可以设置每行里面的内容对齐方式
+          
+          
+          
+          align="left" 表示左对齐
+          align="right" 表示右对齐
+          align="center" 表示居中对齐
+          align="content" 表示内容对齐
+          align="justify" 表示两端对齐
+          align="char" 表示字符对齐
+          align="inherit" 表示继承父元素对齐方式
+          -->
+        <table border="1px" cellspacing="0px" cellpadding="10px" align="content">
+          <tr align="center">
+            <td>姓名</td>
+            <td>年龄</td>
+            <td>住址</td>
+          </tr>
+          <tr align="center">
+            <td>张三</td>
+            <td>18</td>
+            <td>上海</td>
+          </tr>
+          <tr align="center">
+            <td>李四</td>
+            <td>20</td>
+            <td>北京</td>
+          </tr>
+        </table>
+
+        <!-- 列的第二种标签：th
+          th标签的语义为：表头（table header） 
+          效果：文字加粗，剧中
+           -->
+         <table border="1px" cellspacing="0px" cellpadding="10px" align="content">
+          <tr>
+            <th>姓名</th>
+            <th>年龄</th>
+            <th>住址</th> 
+          </tr>
+          <tr>
+            <th>张三</th>
+            <th>18</th>
+            <th>上海</th>
+          </tr>
+          <tr>
+            <th>李四</th>
+            <th>20</th>
+            <th>北京</th>
+          </tr>
+        </table>
+
+
+        <!-- 给表头添加背景颜色
+         1 bgcolor属性可以设置表头的背景颜色
+          bgcolor="yellow" 代表表头的背景颜色为黄色
+
+        
+          -->
+        <table border="1px" cellspacing="0px" cellpadding="10px" align="content">
+           <caption>三行三列的用户信息表</caption>
+          <tr bgcolor="yellow">
+            <th>姓名</th>
+            <th>年龄</th>
+            <th>住址</th> 
+          </tr>
+          <tr align="center">
+            <th>张三</th>
+            <th>18</th>
+            <th>上海</th>
+          </tr>
+          <tr align="center">
+            <th>李四</th>
+            <th>20</th>
+            <th>北京</th>
+          </tr>
+        </table>
+
+
+</body>
+</html>

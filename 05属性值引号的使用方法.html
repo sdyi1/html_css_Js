@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>属性值引号的使用方法</title>
+</head>
+<body>
+  <!-- 省略属性值引号 -->
+   <a href=https://www.baidu.com>百度一下</a><br/>
+   <!-- 会出现的问题，当值中空格的时候，会出现错误
+    会将“属性”二字判断为一个简略的布尔类型属性，但是实际上没有这个属性，（无用的属性）
+   -->
+    <a href=https://www.baidu.com title=这是一个悬浮属性>百度一下</a><br/>
+
+    <!-- 引号嵌套 可以单引号嵌套双引号，也可以双引号嵌套单引号，但是同类型的引号不能嵌套,除非使用转移字符（实体字符） -->
+    <a href="https://www.baidu.com" title="'这是一个悬浮属性'">百度一下,悬浮会显示单引号</a><br/>
+    <a href="https://www.baidu.com" title='"这是一个悬浮属性"'>百度一下,悬浮会显示双引号</a><br/></body>
+</html>
