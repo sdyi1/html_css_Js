@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>单选控件</title>
+</head>
+<body>
+  <form action="#" method="get">
+
+
+    <p>单选控件：type="radio" </p><br/>
+     男<input type="radio"/>
+    女<input type="radio"/><br/>
+
+    <!-- 问题来了 
+    单选控件需要通过name属性来给多个单选控件分组，name相同的为一组
+         一组内只能选一个 
+         同时name也是提交给后端数据的键值对中的key-->
+        男<input type="radio" name="sex"/>
+        女<input type="radio" name="sex"/><br/>
+
+     <!--思考： 上面这个情况我们提交给后端的是什么？ 
+          答案：什么也没有提交
+          想要提交男或女，需要给单选控件添加value属性
+          
+          同时防止用户恶意提交空值，我们可以通过checked属性设置其中一个为默认值
+     -->   
+
+      男<input type="radio" name="sex1" value="0" checked="checked"/>
+        女<input type="radio" name="sex1" value="1" /><br/>
+    <input type="submit" value="提交"/>
+    
+
+    
+
+
+
+
+  </form>
+</body>
+</html>

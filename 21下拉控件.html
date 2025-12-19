@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>下拉控件</title>
+</head>
+<body>
+  <p>下拉控件标签：select<br/>
+     select标签的name属性，表示这个下拉控件的标识符，提交的key<br/>
+    下拉选项标签：option <br/>
+    option标签的value属性，表示这个选项提交的的值</p><br/>
+  <form action="#">
+    <select name="sex">
+      <option value="1">男</option>
+      <option value="2">女</option>
+    </select>
+
+    <!-- 多选 
+     size属性，表示下拉框显示的选项数量
+     multiple属性，表示可以多选
+    -->
+     <select name="hobby" size="3" multiple>
+      <option value="0">唱</option>
+      <option value="1">跳</option>
+      <option value="2">rap</option>
+      <option value="3">篮球</option>
+      </select>
+    <input type="submit" value="提交">
+  </form>
+</body>
+</html>
